@@ -1,0 +1,34 @@
+{
+  "name": "tree-sitter-cronus",
+  "version": "0.1.0",
+  "description": "CRONUS language grammar for tree-sitter",
+  "license": "MIT",
+  "keywords": ["tree-sitter", "cronus", "parser", "grammar"],
+  "main": "bindings/node",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cronusmaster/tree-sitter-cronus"
+  },
+  "bugs": {
+    "url": "https://github.com/cronusmaster/tree-sitter-cronus/issues"
+  },
+  "homepage": "https://github.com/cronusmaster/tree-sitter-cronus#readme",
+  "dependencies": {
+    "nan": "^2.18.0"
+  },
+  "devDependencies": {
+    "tree-sitter-cli": "^0.22.0"
+  },
+  "scripts": {
+    "generate": "tree-sitter generate",
+    "test": "tree-sitter test",
+    "parse": "tree-sitter parse"
+  },
+  "tree-sitter": [
+    {
+      "scope": "source.cronus",
+      "file-types": ["cronus"],
+      "highlights": "queries/highlights.scm"
+    }
+  ]
+}

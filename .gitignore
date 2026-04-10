@@ -1,0 +1,18 @@
+node_modules/
+build/
+*.log
+*.wasm
+
+# Generated parser artifacts (regenerate with `tree-sitter generate`)
+src/parser.c
+src/tree_sitter/
+src/grammar.json
+src/node-types.json
+
+# Native bindings (regenerate with tree-sitter generate + node-gyp rebuild)
+bindings/
+binding.gyp
+
+# Editor / OS
+.DS_Store
+*.swp
